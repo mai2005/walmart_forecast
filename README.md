@@ -15,6 +15,8 @@ pip install -r requirements.txt
 
 ## Dữ liệu
 
+Dữ liệu kaggle: https://www.kaggle.com/datasets/anggundwilestari/walmart-sales-forecasting
+
 Bốn file CSV gốc đặt trong `../archive/` (cạnh thư mục `walmart_forecast/`):
 
 - `train - Walmart Sales Forecast.csv`
