@@ -1,0 +1,4 @@
+split,rows_before,rows_after_preprocessing,lag_1_filled,roll_mean_4_filled,n_features
+train,305982,305982,7098,4532,14
+val,77058,77058,1159,371,14
+test,38530,38530,521,150,14

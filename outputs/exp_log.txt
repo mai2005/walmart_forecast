@@ -1,0 +1,83 @@
+train rows 305982, validation rows 77058
+naive {'model': 'naive', 'use_history': True, 'params': '{}', 'MAE': 1761.1862654753563, 'RMSE': 3993.930119312831, 'WMAE': 1782.5201612921337, 'fit_seconds': 0.0, 'predict_seconds': 0.0}
+naive fallback usage {'exact_previous_week': 75899, 'last_known_observation': 1143, 'dept_median': 16, 'global_median': 0}
+decision_tree True {'max_depth': 8, 'min_samples_leaf': 20} {'MAE': 1695.17, 'RMSE': 3742.08, 'WMAE': 1766.61} fit 1.6s
+decision_tree True {'max_depth': 8, 'min_samples_leaf': 50} {'MAE': 1694.58, 'RMSE': 3773.89, 'WMAE': 1768.41} fit 1.6s
+decision_tree True {'max_depth': 12, 'min_samples_leaf': 20} {'MAE': 1612.9, 'RMSE': 3555.02, 'WMAE': 1667.1} fit 2.3s
+decision_tree True {'max_depth': 12, 'min_samples_leaf': 50} {'MAE': 1617.61, 'RMSE': 3623.99, 'WMAE': 1678.87} fit 2.3s
+decision_tree True {'max_depth': 16, 'min_samples_leaf': 20} {'MAE': 1611.94, 'RMSE': 3555.23, 'WMAE': 1667.13} fit 2.8s
+decision_tree True {'max_depth': 16, 'min_samples_leaf': 50} {'MAE': 1608.9, 'RMSE': 3601.1, 'WMAE': 1667.71} fit 2.7s
+random_forest True {'n_estimators': 100, 'max_depth': 12, 'min_samples_leaf': 5, 'max_features': 0.5} {'MAE': 1514.12, 'RMSE': 3279.12, 'WMAE': 1553.59} fit 7.6s
+random_forest True {'n_estimators': 100, 'max_depth': 12, 'min_samples_leaf': 20, 'max_features': 0.5} {'MAE': 1517.81, 'RMSE': 3331.53, 'WMAE': 1558.88} fit 8.5s
+random_forest True {'n_estimators': 100, 'max_depth': 20, 'min_samples_leaf': 5, 'max_features': 0.5} {'MAE': 1457.96, 'RMSE': 3166.73, 'WMAE': 1488.96} fit 12.8s
+random_forest True {'n_estimators': 100, 'max_depth': 20, 'min_samples_leaf': 20, 'max_features': 0.5} {'MAE': 1484.09, 'RMSE': 3274.33, 'WMAE': 1522.98} fit 12.4s
+random_forest True {'n_estimators': 200, 'max_depth': 12, 'min_samples_leaf': 5, 'max_features': 0.5} {'MAE': 1511.93, 'RMSE': 3273.14, 'WMAE': 1551.2} fit 19.6s
+random_forest True {'n_estimators': 200, 'max_depth': 12, 'min_samples_leaf': 20, 'max_features': 0.5} {'MAE': 1517.15, 'RMSE': 3328.96, 'WMAE': 1559.38} fit 18.9s
+random_forest True {'n_estimators': 200, 'max_depth': 20, 'min_samples_leaf': 5, 'max_features': 0.5} {'MAE': 1454.97, 'RMSE': 3155.4, 'WMAE': 1486.5} fit 29.5s
+random_forest True {'n_estimators': 200, 'max_depth': 20, 'min_samples_leaf': 20, 'max_features': 0.5} {'MAE': 1483.24, 'RMSE': 3275.87, 'WMAE': 1522.51} fit 26.9s
+hist_gradient_boosting True {'learning_rate': 0.05, 'max_iter': 200, 'max_leaf_nodes': 31} {'MAE': 1489.49, 'RMSE': 3128.55, 'WMAE': 1516.53} fit 3.3s
+hist_gradient_boosting True {'learning_rate': 0.05, 'max_iter': 200, 'max_leaf_nodes': 63} {'MAE': 1416.66, 'RMSE': 2957.43, 'WMAE': 1436.56} fit 2.3s
+hist_gradient_boosting True {'learning_rate': 0.05, 'max_iter': 500, 'max_leaf_nodes': 31} {'MAE': 1398.93, 'RMSE': 2912.52, 'WMAE': 1417.96} fit 3.6s
+hist_gradient_boosting True {'learning_rate': 0.05, 'max_iter': 500, 'max_leaf_nodes': 63} {'MAE': 1353.12, 'RMSE': 2815.98, 'WMAE': 1374.92} fit 5.1s
+hist_gradient_boosting True {'learning_rate': 0.1, 'max_iter': 200, 'max_leaf_nodes': 31} {'MAE': 1423.06, 'RMSE': 2961.2, 'WMAE': 1451.83} fit 1.5s
+hist_gradient_boosting True {'learning_rate': 0.1, 'max_iter': 200, 'max_leaf_nodes': 63} {'MAE': 1370.49, 'RMSE': 2843.3, 'WMAE': 1388.39} fit 2.2s
+hist_gradient_boosting True {'learning_rate': 0.1, 'max_iter': 500, 'max_leaf_nodes': 31} {'MAE': 1360.82, 'RMSE': 2838.3, 'WMAE': 1382.33} fit 3.7s
+hist_gradient_boosting True {'learning_rate': 0.1, 'max_iter': 500, 'max_leaf_nodes': 63} {'MAE': 1328.13, 'RMSE': 2777.83, 'WMAE': 1350.42} fit 5.5s
+decision_tree False {'max_depth': 8, 'min_samples_leaf': 20} {'MAE': 5912.49, 'RMSE': 9572.01, 'WMAE': 5961.06} fit 0.4s
+decision_tree False {'max_depth': 8, 'min_samples_leaf': 50} {'MAE': 5913.41, 'RMSE': 9575.89, 'WMAE': 5961.5} fit 0.3s
+decision_tree False {'max_depth': 12, 'min_samples_leaf': 20} {'MAE': 3407.81, 'RMSE': 6174.89, 'WMAE': 3432.6} fit 0.4s
+decision_tree False {'max_depth': 12, 'min_samples_leaf': 50} {'MAE': 3440.45, 'RMSE': 6225.2, 'WMAE': 3478.76} fit 0.4s
+decision_tree False {'max_depth': 16, 'min_samples_leaf': 20} {'MAE': 2340.67, 'RMSE': 4603.34, 'WMAE': 2360.65} fit 0.5s
+decision_tree False {'max_depth': 16, 'min_samples_leaf': 50} {'MAE': 2439.64, 'RMSE': 4797.11, 'WMAE': 2491.73} fit 0.5s
+random_forest False {'n_estimators': 100, 'max_depth': 12, 'min_samples_leaf': 5, 'max_features': 0.5} {'MAE': 5738.09, 'RMSE': 8794.87, 'WMAE': 5781.18} fit 1.5s
+random_forest False {'n_estimators': 100, 'max_depth': 12, 'min_samples_leaf': 20, 'max_features': 0.5} {'MAE': 5650.44, 'RMSE': 8664.17, 'WMAE': 5713.19} fit 2.2s
+random_forest False {'n_estimators': 100, 'max_depth': 20, 'min_samples_leaf': 5, 'max_features': 0.5} {'MAE': 2754.79, 'RMSE': 4756.22, 'WMAE': 2849.78} fit 3.2s
+random_forest False {'n_estimators': 100, 'max_depth': 20, 'min_samples_leaf': 20, 'max_features': 0.5} {'MAE': 3579.28, 'RMSE': 5958.82, 'WMAE': 3713.9} fit 2.8s
+random_forest False {'n_estimators': 200, 'max_depth': 12, 'min_samples_leaf': 5, 'max_features': 0.5} {'MAE': 5744.8, 'RMSE': 8804.95, 'WMAE': 5786.31} fit 4.5s
+random_forest False {'n_estimators': 200, 'max_depth': 12, 'min_samples_leaf': 20, 'max_features': 0.5} {'MAE': 5713.81, 'RMSE': 8715.55, 'WMAE': 5778.65} fit 4.4s
+random_forest False {'n_estimators': 200, 'max_depth': 20, 'min_samples_leaf': 5, 'max_features': 0.5} {'MAE': 2795.27, 'RMSE': 4805.36, 'WMAE': 2895.21} fit 6.5s
+random_forest False {'n_estimators': 200, 'max_depth': 20, 'min_samples_leaf': 20, 'max_features': 0.5} {'MAE': 3566.19, 'RMSE': 5925.23, 'WMAE': 3701.85} fit 5.7s
+hist_gradient_boosting False {'learning_rate': 0.05, 'max_iter': 200, 'max_leaf_nodes': 31} {'MAE': 2830.61, 'RMSE': 4949.21, 'WMAE': 2824.48} fit 2.1s
+hist_gradient_boosting False {'learning_rate': 0.05, 'max_iter': 200, 'max_leaf_nodes': 63} {'MAE': 2395.23, 'RMSE': 4356.32, 'WMAE': 2392.19} fit 3.2s
+hist_gradient_boosting False {'learning_rate': 0.05, 'max_iter': 500, 'max_leaf_nodes': 31} {'MAE': 2255.5, 'RMSE': 4193.64, 'WMAE': 2249.87} fit 5.3s
+hist_gradient_boosting False {'learning_rate': 0.05, 'max_iter': 500, 'max_leaf_nodes': 63} {'MAE': 2071.25, 'RMSE': 4001.95, 'WMAE': 2067.05} fit 5.3s
+hist_gradient_boosting False {'learning_rate': 0.1, 'max_iter': 200, 'max_leaf_nodes': 31} {'MAE': 2341.08, 'RMSE': 4285.96, 'WMAE': 2337.35} fit 1.5s
+hist_gradient_boosting False {'learning_rate': 0.1, 'max_iter': 200, 'max_leaf_nodes': 63} {'MAE': 2108.53, 'RMSE': 4036.93, 'WMAE': 2105.2} fit 2.1s
+hist_gradient_boosting False {'learning_rate': 0.1, 'max_iter': 500, 'max_leaf_nodes': 31} {'MAE': 2059.51, 'RMSE': 3994.92, 'WMAE': 2056.25} fit 3.6s
+hist_gradient_boosting False {'learning_rate': 0.1, 'max_iter': 500, 'max_leaf_nodes': 63} {'MAE': 1995.94, 'RMSE': 3952.37, 'WMAE': 1994.66} fit 4.9s
+sum of best validation MAE per feature mode (use_history): {True: 4392.000528232425, False: 7091.40265200435} -> chosen True
+{
+  "decision_tree": {
+    "use_history": true,
+    "params": {
+      "max_depth": 16,
+      "min_samples_leaf": 50
+    },
+    "val_MAE": 1608.8967116783163,
+    "val_RMSE": 3601.101307758064,
+    "val_WMAE": 1667.7093710873992
+  },
+  "random_forest": {
+    "use_history": true,
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 20,
+      "min_samples_leaf": 5,
+      "max_features": 0.5
+    },
+    "val_MAE": 1454.9747513784969,
+    "val_RMSE": 3155.3954592055175,
+    "val_WMAE": 1486.5032808152762
+  },
+  "hist_gradient_boosting": {
+    "use_history": true,
+    "params": {
+      "learning_rate": 0.1,
+      "max_iter": 500,
+      "max_leaf_nodes": 63
+    },
+    "val_MAE": 1328.1290651756115,
+    "val_RMSE": 2777.826330263417,
+    "val_WMAE": 1350.4240124587052
+  }
+}

@@ -1,0 +1,6 @@
+metric,value
+store_dept_groups,3331
+groups_with_all_143_weeks,2660
+groups_below_143_weeks,671
+groups_below_10_weeks,164
+week_gaps_over_7_days,5447

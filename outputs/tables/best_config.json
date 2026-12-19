@@ -1,0 +1,35 @@
+{
+  "decision_tree": {
+    "use_history": true,
+    "params": {
+      "max_depth": 16,
+      "min_samples_leaf": 50
+    },
+    "val_MAE": 1608.8967116783163,
+    "val_RMSE": 3601.101307758064,
+    "val_WMAE": 1667.7093710873992
+  },
+  "random_forest": {
+    "use_history": true,
+    "params": {
+      "n_estimators": 200,
+      "max_depth": 20,
+      "min_samples_leaf": 5,
+      "max_features": 0.5
+    },
+    "val_MAE": 1454.9747513784969,
+    "val_RMSE": 3155.3954592055175,
+    "val_WMAE": 1486.5032808152762
+  },
+  "hist_gradient_boosting": {
+    "use_history": true,
+    "params": {
+      "learning_rate": 0.1,
+      "max_iter": 500,
+      "max_leaf_nodes": 63
+    },
+    "val_MAE": 1328.1290651756115,
+    "val_RMSE": 2777.826330263417,
+    "val_WMAE": 1350.4240124587052
+  }
+}

@@ -1,0 +1,15 @@
+group,feature
+base,Store
+base,Dept
+base,Type
+base,Size
+base,month
+base,week
+base,IsHoliday
+history,lag_1
+history,lag_2
+history,lag_4
+history,roll_mean_4
+history,roll_std_4
+history,roll_mean_8
+history,roll_std_8
